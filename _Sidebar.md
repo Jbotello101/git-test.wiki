@@ -1,1 +1,1 @@
-Sidebar going somewhere
+Just a sidebar with some info
