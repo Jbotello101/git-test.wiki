@@ -1,1 +1,1 @@
-Just a sidebar with some info
+[How to add tips](https://github.com/Jbotello101/git-test/wiki/How-to-deal-with-x)
